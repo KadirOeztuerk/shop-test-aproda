@@ -45,16 +45,14 @@ export default function Home() {
     const pageNumbers = [...Array(totalPages).keys()].map(n => n + 1);
 
   return (
-    
-  <div >
-    <div className="x-shop">
-        <Hero />
+  <>
+    <Hero />
 
-        <div className="album py-5 bg-body-tertiary">
+      <div className="album py-5 bg-body-tertiary">
         <div className="container">
           <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
 
-            {/*CARD */}
+            {/* Card */}
             {currentProducts.map((item) => (
               <Cards key={item.id} 
               title={item.title} 
@@ -65,7 +63,7 @@ export default function Home() {
               openModal={openModal}/>
             ))}
 
-            {/* GPT */}
+            {/* GPT & Bootsrap */}
             <nav>
               <ul className="pagination justify-content-center mt-4">
                 {pageNumbers.map(number => (
@@ -95,16 +93,8 @@ export default function Home() {
             )}
 
           </div>
-
-          
-
         </div>
-</div>
-
-
-        
-    </div>
-  </div>
-    
+      </div> 
+  </>
   );
 }
